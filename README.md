@@ -206,7 +206,7 @@ Full results and per-item error analysis are in `results/` and `docs/Task3_Risk_
 
 ## 📝 **License**
 
-This project's code is released under the [MIT License](LICENSE) *(TODO: confirm with our Challenge Advisor and add a `LICENSE` file)*. The CUAD dataset is © The Atticus Project and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+This project was created for educational purposes as part of the Break Through Tech AI Studio and is not released under an open-source license. The CUAD dataset is © The Atticus Project and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 
