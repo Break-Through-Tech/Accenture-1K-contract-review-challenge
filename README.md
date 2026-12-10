@@ -12,8 +12,8 @@ A clause-detection and risk-triage system for commercial contracts, built for **
 | Michael Katongole | [@michaelseth5](https://github.com/michaelseth5) | TF-IDF baseline, DistilRoBERTa architecture, end-to-end pipeline |
 | Yutika Deshpande | [@yd659](https://github.com/yd659) | Dataset preparation, tokenization and label encoding, risk scorer |
 | Naavya Vig | [@NaavyaV](https://github.com/NaavyaV) | EDA, TF-IDF experiments, GPU training and threshold calibration, risk scorer |
-| Aditi Kamath | [@TODO](https://github.com/) | Contract-level data splits, evaluation and threshold tuning, risk validation |
-| Giovanna Rodriguez | [@TODO](https://github.com/) | Evaluation and error analysis, end-to-end pipeline, roadmap |
+| Aditi Kamath | [@aditikamath2](https://github.com/aditikamath2) | Contract-level data splits, evaluation and threshold tuning, risk validation |
+| Giovanna Rodriguez | [@Kraehe](https://github.com/Kraehe) | Evaluation and error analysis, end-to-end pipeline, roadmap |
 
 ---
 
